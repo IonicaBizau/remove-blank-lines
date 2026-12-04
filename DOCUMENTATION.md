@@ -13,7 +13,6 @@ Variable with regex to validate blank lines
 Remove blank lines from a string.
 
 #### Params
-
 - **String** `input`: The input string.
 
 #### Return
